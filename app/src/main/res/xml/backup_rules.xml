@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<full-backup-content>
+    <exclude domain="file" path="datastore/user_prefs.preferences_pb"/>
+
+    <exclude domain="database" path="minda.db"/>
+</full-backup-content>
